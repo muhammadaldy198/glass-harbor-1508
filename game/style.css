@@ -1,0 +1,7 @@
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;background:#04060f;color:#e8f2ff;font-family:Georgia,'Times New Roman',serif}
+#stage{position:relative;width:min(100vw,177.78vh);margin:0 auto}
+#game{display:block;width:100%;height:auto;background:#04060f}
+#modes{position:absolute;right:14px;top:200px;display:flex;flex-direction:column;gap:6px}
+#modes button{font:600 13px Georgia,serif;letter-spacing:.04em;color:#dff3ff;background:rgba(8,22,44,.88);border:1px solid #57c8e8;border-radius:6px;padding:7px 10px;cursor:pointer}
+#modes button:hover,#modes button:focus{background:#164a6e;outline:2px solid #ffd98a}
